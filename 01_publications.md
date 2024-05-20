@@ -10,9 +10,14 @@ permalink: /publications/
 
 
 # Journal Publications
-1. [Federated Over-the-Air Subspace Learning from Incomplete Data](https://arxiv.org/pdf/2002.12873.pdf) \\
+
+1. [Matrix Approximation with Side Information: When Column Sampling is Enough](https://arxiv.org/abs/2212.05469) \\
+Jeongmin Chae, *Praneeth Narayanamurthy*, Selin Bac, Shaama Mallikarjun Sharada, and Urbashi Mitra, \\
+ - **IEEE Transactions on Signal Processing**, April 2024. 
+
+1. [Federated Over-the-Air Subspace Learning from Incomplete Data](https://arxiv.org/abs/2002.12873) \\
 *Praneeth Narayanamurthy*, Namrata Vaswani, and Aditya Ramamoorthy, \\
- - to appear, **IEEE Transactions on Signal Processing**, Jun 2022.
+ - **IEEE Transactions on Signal Processing**, Jun 2022.
 
 1. [Fast Robust Subspace Tracking via PCA in Sparse Data-Dependent Noise](https://arxiv.org/abs/2006.08030) \\
 *Praneeth Narayanamurthy*, and Namrata Vaswani \\
@@ -43,6 +48,10 @@ Namrata Vaswani and *Praneeth Narayanamurthy*\\
 
 
 # Conference and Workshop Publications
+
+1. Sketched Column-Based Matrix Approximationwith Side Information \\
+Jeongmin Chae, *Praneeth Narayanamurthy*, Selin Bac, Shaama Mallikarjun Sharada, and Urbashi Mitra, **ICASSP 2024**
+
 
 1. Column-Based Matrix Approximation with Quasi-Polynomial Structure \\
 Jeongmin Chae, *Praneeth Narayanamurthy*, Selin Bac, Shaama Mallikarjun Sharada, and Urbashi Mitra, **ICASSP 2023**
