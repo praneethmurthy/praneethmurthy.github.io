@@ -11,4 +11,4 @@ In what seems like a previous life, I received my Bachelor of Technology degree 
 
 You can find more information in my [CV](./cv_pn.pdf) and [Resume](./resume_pn.pdf).
 
-**Note:** most of the website is not regularly updated, check [LinkedIn[(https://www.linkedin.com/in/praneeth-narayanamurthy-a09135a7/)/[Google Scholar](https://scholar.google.com/citations?hl=en&user=3A2J0esAAAAJ&view_op=list_works&sortby=pubdate) for latest updates.
+**Note:** most of the website is not regularly updated, check [LinkedIn](https://www.linkedin.com/in/praneeth-narayanamurthy-a09135a7/)/[Google Scholar](https://scholar.google.com/citations?hl=en&user=3A2J0esAAAAJ&view_op=list_works&sortby=pubdate) for latest updates.
